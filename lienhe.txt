@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Liên hệ</title>
+
+    <!-- GỌI CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+
+    <h2>Liên hệ</h2>
+
+    <p>📧 Email: lethuhang061@gmail.com</p>
+    <p>📱 SĐT: 0987287507</p>
+
+    <p>
+        <a href="https://facebook.com/le.thu.hangg.08" target="_blank" class="fb-link">
+            Facebook của tôi
+        </a>
+    </p>
+
+</div>
+
+</body>
+</html>
